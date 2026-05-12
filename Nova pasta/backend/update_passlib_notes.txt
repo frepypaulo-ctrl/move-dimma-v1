@@ -1,0 +1,4 @@
+bcrypt/passlib: erro apareceu ao iniciar (passlib 'trapped' error reading bcrypt version). Isso não impede o servidor quando o bcrypt nativo está presente.
+
+Se voltar a falhar, remova 'passlib' das dependências e use apenas 'bcrypt' no backend.
+
